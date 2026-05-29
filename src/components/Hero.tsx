@@ -57,7 +57,7 @@ export default function Hero() {
         </div>
         <div className="relative animate-fade-up" style={{ animationDelay: "0.2s" }}>
           <div className="absolute -inset-4 .bg-gradient-to-br from-gold/30 to-nude/20 blur-2xl" />
-          <div className="relative aspect-\[4\/5\] overflow-hidden rounded-sm shadow-luxury">
+          <div className="relative aspect-\[4/5\] overflow-hidden rounded-[2.5rem] shadow-luxury">
             <img src={ceo} alt="Founder of Glam & Wow" className="w-full h-full object-cover" />
             <div className="absolute inset-0 .bg-gradient-to-t from-espresso/40 via-transparent to-transparent" />
             <div className="absolute bottom-6 left-6 right-6 text-cream">
