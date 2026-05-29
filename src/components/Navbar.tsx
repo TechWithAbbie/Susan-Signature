@@ -31,10 +31,8 @@ export default function Navbar() {
     >
       <nav className="max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between h-20">
         <a href="#home" className="flex items-center gap-3">
-          <img src={logo} alt="Susan Signature" className="h-12 w-12 object-contain" />
-          <span className="hidden sm:block font-display text-xl text-espresso tracking-wide">
-            Susan Signature
-          </span>
+          <img src={logo} alt="Glam & Wow" className="h-30 w-30 object-contain" />
+          <span className="hidden sm:block font-display text-xl text-espresso tracking-wide"></span>
         </a>
         <ul className="hidden lg:flex items-center gap-9">
           {links.map((l) => (

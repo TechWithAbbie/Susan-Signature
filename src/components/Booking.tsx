@@ -45,10 +45,10 @@ export default function Booking() {
         <div className="lg:col-span-2">
           <p className="text-xs uppercase tracking-luxury text-gold mb-4">Reserve Your Date</p>
           <h2 className="font-display text-4xl md:text-5xl text-espresso mb-6 leading-tight">
-            Book your <em className="italic text-gradient-gold">signature look</em>
+            Book your <em className="italic text-gradient-gold">Glam look</em>
           </h2>
           <p className="text-coffee font-light leading-relaxed mb-8">
-            Share a few details and Susan will personally reach out to confirm your appointment
+            Share a few details and Glam & Wow will personally reach out to confirm your appointment
             and walk you through the experience.
           </p>
           <div className="space-y-5">
@@ -74,7 +74,8 @@ export default function Booking() {
               <CheckCircle2 className="mx-auto text-gold mb-6" size={56} />
               <h3 className="font-display text-3xl text-espresso mb-4">Thank you</h3>
               <p className="text-coffee font-light leading-relaxed max-w-md mx-auto">
-                Thank you for booking with Susan Signature. We will contact you shortly to confirm your appointment.
+                Thank you for booking with Glam & Wow. We will contact you shortly to confirm your
+                appointment.
               </p>
             </div>
           ) : (
@@ -93,7 +94,9 @@ export default function Booking() {
                     className="w-full bg-cream border border-border px-4 py-3 text-espresso focus:outline-none focus:border-gold transition-colors"
                   >
                     <option value="">Select a service</option>
-                    {services.map((s) => <option key={s}>{s}</option>)}
+                    {services.map((s) => (
+                      <option key={s}>{s}</option>
+                    ))}
                   </select>
                 </div>
                 <Field label="Preferred Date" name="date" type="date" />
@@ -126,7 +129,17 @@ export default function Booking() {
   );
 }
 
-function Field({ label, name, type, placeholder }: { label: string; name: string; type: string; placeholder?: string }) {
+function Field({
+  label,
+  name,
+  type,
+  placeholder,
+}: {
+  label: string;
+  name: string;
+  type: string;
+  placeholder?: string;
+}) {
   return (
     <div>
       <label className="block text-xs uppercase tracking-luxury text-coffee mb-2">{label}</label>

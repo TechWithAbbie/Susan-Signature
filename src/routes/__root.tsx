@@ -72,15 +72,27 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Susan Signature — Elite Bridal Beauty Artist" },
-      { name: "description", content: "Luxury bridal beauty booking for elite makeup, hairstyling, and gele artistry by Susan Signature, Northampton UK." },
-      { name: "author", content: "Susan Signature" },
-      { property: "og:title", content: "Susan Signature — Elite Bridal Beauty Artist" },
-      { property: "og:description", content: "Luxury bridal beauty booking for elite makeup, hairstyling, and gele artistry by Susan Signature, Northampton UK." },
+      { title: "Glam & Wow — Enhancing Beauties 100%" },
+      {
+        name: "description",
+        content:
+          "Professional makeup artistry, Gele specialist, and beauty coaching by Glam & Wow. Based in Winnipeg, Manitoba, Canada. Available for travel.",
+      },
+      { name: "author", content: "Glam & Wow" },
+      { property: "og:title", content: "Glam & Wow — Enhancing Beauties 100%" },
+      {
+        property: "og:description",
+        content:
+          "Professional makeup artistry, Gele specialist, and beauty coaching by Glam & Wow. Based in Winnipeg, Manitoba, Canada. Available for travel.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:title", content: "Susan Signature — Elite Bridal Beauty Artist" },
-      { name: "twitter:description", content: "Luxury bridal beauty booking for elite makeup, hairstyling, and gele artistry by Susan Signature, Northampton UK." },
+      { name: "twitter:title", content: "Glam & Wow — Enhancing Beauties 100%" },
+      {
+        name: "twitter:description",
+        content:
+          "Professional makeup artistry, Gele specialist, and beauty coaching by Glam & Wow. Based in Winnipeg, Manitoba, Canada. Available for travel.",
+      },
     ],
     links: [
       {

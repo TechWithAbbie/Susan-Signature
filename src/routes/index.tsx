@@ -14,17 +14,17 @@ import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Susan Signature — Elite Bridal Beauty Artist · Northampton, UK" },
+      { title: "Glam & Wow — Elite Bridal Beauty Artist · Winnipeg, Mannitoba - Canada" },
       {
         name: "description",
         content:
-          "Susan Signature: luxury bridal makeup, hairstyling and gele artistry by Susan Smart, based in Northampton, United Kingdom. Available for travel.",
+          "Glam & Wow: Professional makeup artistry for every occasion  by Glam & Wow, based in Winnipeg, Canada. Available for travel.",
       },
-      { property: "og:title", content: "Susan Signature — Elite Bridal Beauty Artist" },
+      { property: "og:title", content: "Glam & Wow — Beauty Coach | Gele Pro" },
       {
         property: "og:description",
         content:
-          "Luxury bridal makeup, hairstyling, and gele artistry for women who want to look unforgettable on their special day.",
+          "Luxury bridal makeup, and gele artistry for women who want to look unforgettable on their special day.",
       },
       { property: "og:type", content: "website" },
     ],

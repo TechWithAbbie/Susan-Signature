@@ -2,7 +2,7 @@ import { Star } from "lucide-react";
 
 const reviews = [
   {
-    text: "Susan made me feel so beautiful and confident on my special day.",
+    text: "Glam & Wow made me feel so beautiful and confident on my special day.",
     name: "Amaka O.",
     role: "Bride",
   },
@@ -14,12 +14,16 @@ const reviews = [
   { text: "Very professional, calm, and detailed.", name: "Rachel B.", role: "Client" },
   { text: "My bridal look came out absolutely stunning.", name: "Ngozi A.", role: "Bride" },
   { text: "Truly an artist. I felt elegant from start to finish.", name: "Sade K.", role: "Bride" },
-  { text: "Booking Susan was the best decision of my wedding.", name: "Tolu M.", role: "Bride" },
+  {
+    text: "Booking Glam & Wow was the best decision of my wedding.",
+    name: "Tolu M.",
+    role: "Bride",
+  },
 ];
 
 function Card({ r }: { r: (typeof reviews)[number] }) {
   return (
-    <div className="shrink-0 w-[340px] md:w-[420px] bg-card border border-border p-8 shadow-soft mx-3">
+    <div className="shrink-0 w-85 md:w-105 bg-card border border-border p-8 shadow-soft mx-3">
       <div className="flex gap-1 mb-4 text-gold">
         {Array.from({ length: 5 }).map((_, i) => (
           <Star key={i} size={14} fill="currentColor" strokeWidth={0} />
@@ -50,8 +54,8 @@ export default function Reviews() {
             <Card key={i} r={r} />
           ))}
         </div>
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-20 bg-gradient-to-r from-espresso to-transparent" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-20 bg-gradient-to-l from-espresso to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-20 bg-linear-to-r from-espresso to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-20 bg-linear-to-r from-espresso to-transparent" />
       </div>
     </section>
   );

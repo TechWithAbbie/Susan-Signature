@@ -3,16 +3,44 @@ import g2 from "@/assets/gallery-2.png";
 import g3 from "@/assets/gallery-3.png";
 import g4 from "@/assets/gallery-4.png";
 import g5 from "@/assets/gallery-5.png";
-import g13 from "@/assets/gallery-13.jpg";
-import g14 from "@/assets/gallery-14.jpg";
+import g6 from "@/assets/gallery-6.png";
+import g7 from "@/assets/gallery-7.png";
+import g8 from "@/assets/gallery-8.png";
 
 const services = [
-  { title: "Bridal Makeup", desc: "Flawless, long-lasting bridal glam designed to last from ceremony to celebration.", img: g1 },
-  { title: "Occasion Makeup", desc: "Editorial soft glam for engagements, parties, photoshoots and milestone events.", img: g2 },
-  { title: "Hairstyling", desc: "Polished updos, sleek ponytails, bouncy curls and silk press finishes.", img: g3 },
-  { title: "Gele Styling", desc: "Signature gele artistry honoring tradition with modern, structured silhouettes.", img: g4 },
-  { title: "Bridal Beauty Package", desc: "Full bridal experience — makeup, hair and gele crafted as one cohesive look.", img: g14 },
-  { title: "Travel Beauty Service", desc: "Destination-ready service across the UK and internationally on request.", img: g5 },
+  {
+    title: "Occasion Makeup",
+    desc: "Flawless, long-lasting bridal glam designed to last from ceremony to celebration.",
+    img: g1,
+  },
+
+  {
+    title: "Glam look",
+    desc: "Flawless Glam for occasions.",
+    img: g7,
+  },
+
+  {
+    title: "Party Makeup",
+    desc: "Editorial soft glam for engagements, parties, photoshoots and milestone events.",
+    img: g2,
+  },
+
+  {
+    title: "Gele Styling",
+    desc: "Signature gele artistry honoring tradition with modern, structured silhouettes.",
+    img: g3,
+  },
+  {
+    title: "Beauty Package",
+    desc: "Full experience — makeup,cohesive look.",
+    img: g8,
+  },
+  {
+    title: "Travel Beauty Service",
+    desc: "Destination-ready service across the UK and internationally on request.",
+    img: g5,
+  },
 ];
 
 export default function Services() {
@@ -20,7 +48,7 @@ export default function Services() {
     <section id="services" className="py-24 lg:py-32 bg-gradient-luxury">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <div className="text-center mb-16 max-w-2xl mx-auto">
-          <p className="text-xs uppercase tracking-luxury text-gold mb-4">Signature Services</p>
+          <p className="text-xs uppercase tracking-luxury text-gold mb-4">Glam Services</p>
           <h2 className="font-display text-4xl md:text-5xl text-espresso mb-5">
             A curated suite of <em className="italic text-gradient-gold">beauty experiences</em>
           </h2>

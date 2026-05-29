@@ -1,25 +1,25 @@
+import g1 from "@/assets/gallery-1.png";
+import g2 from "@/assets/gallery-2.png";
+import g3 from "@/assets/gallery-3.png";
+import g4 from "@/assets/gallery-4.png";
+import g5 from "@/assets/gallery-5.png";
 import g6 from "@/assets/gallery-6.png";
 import g7 from "@/assets/gallery-7.png";
 import g8 from "@/assets/gallery-8.png";
 import g9 from "@/assets/gallery-9.png";
-import g10 from "@/assets/gallery-10.jpg";
-import g11 from "@/assets/gallery-11.jpg";
-import g12 from "@/assets/gallery-12.jpg";
-import g14 from "@/assets/gallery-14.jpg";
-import g15 from "@/assets/gallery-15.jpg";
-import g17 from "@/assets/gallery-17.jpg";
-import g13 from "@/assets/gallery-13.jpg";
+// import g17 from "@/assets/gallery-17.jpg";
+// import g13 from "@/assets/gallery-13.jpg";
 
 const items = [
-  { img: g6, label: "View Glam" },
-  { img: g17, label: "Nude Glam" },
-  { img: g7, label: "Soft Glam" },
-  { img: g9, label: "Radiant Bride" },
-  { img: g10, label: "Luxury Finish" },
-  { img: g11, label: "Signature Gele" },
-  { img: g12, label: "Luxury Glam" },
-  { img: g13, label: "Natural Look" },
-  { img: g15, label: "Traditional Bride" },
+  { img: g1, label: "View Glam" },
+  { img: g2, label: "Nude Glam" },
+  { img: g3, label: "Soft Glam" },
+  { img: g4, label: "Radiant Bride" },
+  { img: g5, label: "Luxury Finish" },
+  { img: g6, label: "Signature Gele" },
+  { img: g7, label: "Luxury Glam" },
+  { img: g8, label: "Natural Look" },
+  { img: g9, label: "Beauty Bride" },
 ];
 
 export default function Gallery() {
@@ -29,10 +29,10 @@ export default function Gallery() {
         <div className="text-center mb-16 max-w-2xl mx-auto">
           <p className="text-xs uppercase tracking-luxury text-gold mb-4">The Gallery</p>
           <h2 className="font-display text-4xl md:text-5xl text-espresso mb-5">
-            Moments of <em className="italic text-gradient-gold">signature beauty</em>
+            Moments of <em className="italic text-gradient-gold">glam beauty</em>
           </h2>
           <p className="text-coffee font-light">
-            A glimpse into the artistry, brides and editorial work of Susan Signature.
+            A glimpse into the artistry, brides and editorial work of Glam & Wow.
           </p>
         </div>
         <div className="grid grid-cols-3 gap-3 md:gap-5">

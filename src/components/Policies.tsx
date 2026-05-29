@@ -55,7 +55,7 @@ export default function Policies() {
           ))}
         </div>
         <p className="text-center mt-12 text-xs uppercase tracking-luxury text-gold">
-          @susan_signature
+          @glam.and.wow
         </p>
       </div>
     </section>
